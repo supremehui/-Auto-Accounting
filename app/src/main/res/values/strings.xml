@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Auto Accounting</string>
+
+    <string name="tile_label">记一笔</string>
+
+    <string name="accessibility_service_description">Auto Accounting 自动记账服务：用于自动识别屏幕上的账单信息并进行记录。</string>
+    <string name="service_name">自动记账服务</string>
+
+    <string name="class_example">示例课程</string>
+    <string name="upcomingClassText">即将开始的记账任务</string>
+    <string name="location_example">自动识别中...</string>
+    <string name="qr_code_image_desc">账单二维码</string>
+
+    <string name="default_notification_channel_name">记账通知</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="quick_capture"
+        android:enabled="true"
+        android:icon="@drawable/ic_qs_pin"
+        android:shortcutShortLabel="@string/tile_label"
+        android:shortcutLongLabel="@string/tile_label">
+
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.autoaccounting.supreme"
+            android:targetClass="com.autoaccounting.supreme.capture.CaptureActivity" />
+    </shortcut>
+</shortcuts>
