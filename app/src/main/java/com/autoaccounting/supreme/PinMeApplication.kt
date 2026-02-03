@@ -6,7 +6,7 @@ import android.util.Log
 import com.autoaccounting.supreme.db.DatabaseProvider
 import com.autoaccounting.supreme.usage.SourceAppTracker
 
-class supremeApplication : Application() {
+class PinMeApplication : Application() {
 
     override fun onCreate() {
         super.onCreate()

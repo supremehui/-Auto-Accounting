@@ -47,7 +47,6 @@ fun TutorialDialog(onDismiss: () -> Unit) {
                     step = "2",
                     title = "如何记账",
                     content = "• 快捷磁贴：下拉通知栏，点击“记一笔”直接截屏识别 (推荐)。\n" +
-                            "• 图片分享：在相册查看账单截图时，点击分享并选择本 App。\n" +
                             "• 手动记录：点击首页右下角“+”号。"
                 )
 
@@ -161,7 +160,7 @@ fun AboutDialog(onDismiss: () -> Unit) {
 
                 // 4. 初衷与声明
                 Text(
-                    text = "初衷是为了解决自己的三星手机不能识屏记账（主要是羡慕国产手机,特别是女朋友的VIVO），代码改写全由 Gemini 接手。\n\n本项目自用不传播，不用于盈利和商业用途。",
+                    text = "初衷是为了解决自己的三星手机不能识屏记账（主要是羡慕国产手机,特别是女朋友的VIVO），代码改写全由 Gemini 接手。\n\n本项目不用于盈利和商业用途。",
                     style = MaterialTheme.typography.bodyMedium,
                     textAlign = TextAlign.Center,
                     color = MaterialTheme.colorScheme.onSurface,
@@ -177,6 +176,20 @@ fun AboutDialog(onDismiss: () -> Unit) {
                     fontWeight = FontWeight.Bold,
                     color = MaterialTheme.colorScheme.primary
                     // 移除了 FontFamily.Cursive，防止部分系统缺失导致回退样式不一致
+                )
+
+                Spacer(modifier = Modifier.height(8.dp)) // 增加一点间距
+
+                // 6. 本项目地址 (新增部分)
+                Text(
+                    text = "本项目地址：https://github.com/supremehui/-Auto-Accounting",
+                    style = MaterialTheme.typography.bodySmall,
+                    textAlign = TextAlign.Center,
+                    color = MaterialTheme.colorScheme.primary, // 保持链接颜色一致
+                    modifier = Modifier.clickable {
+                        val intent = Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/supremehui/-Auto-Accounting"))
+                        try { context.startActivity(intent) } catch (e: Exception) {}
+                    }
                 )
             }
         },
